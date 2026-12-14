@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alveena | Software Engineering Student</title>
+  <meta name="description" content="Portfolio of Alveena, BS Software Engineering student at UET Taxila: Java, C++, SQL and design patterns.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    /* Set theme before first paint (no flash) and flag that JS is running */
+    (function () {
+      var d = document.documentElement, t = null;
+      d.classList.add("js");
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (!t) t = "dark";
+      d.setAttribute("data-theme", t);
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Alveena, home"><span class="logo">A</span>Alveena</a>
+      <nav id="nav" class="nav" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-pressed="false" aria-label="Toggle dark mode">Dark</button>
+        <button class="icon-btn nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero-text">
+        <p class="status"><span class="dot" aria-hidden="true"></span>Open to software internships</p>
+        <h1>Hi, I'm Alveena.</h1>
+        <p class="typed-line">I <span id="typed">build well-structured software.</span><span class="caret" aria-hidden="true"></span></p>
+        <p class="lead">BS Software Engineering student at UET Taxila, working in Java, C++ and SQL. I care about clean object-oriented design and well-normalised databases.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">View projects</a>
+          <a class="btn btn-secondary" href="#contact">Contact me</a>
+        </div>
+        <ul class="social">
+          <li><a href="https://github.com/Alveena-Zafar" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/alveena-zafar" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </div>
+
+      <div class="hero-visual">
+        <div class="glow" aria-hidden="true"></div>
+        <div class="avatar-frame">
+          <!-- Replace images/avatar.svg with images/profile.jpg if you want a real photo -->
+          <img src="images/avatar.webp" alt="Avatar of Alveena" width="400" height="480">
+        </div>
+        <span class="float f1" aria-hidden="true">Java</span>
+        <span class="float f2" aria-hidden="true">SQL</span>
+        <span class="float f3" aria-hidden="true">C++</span>
+        <span class="float f4" aria-hidden="true">PL/SQL</span>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="about-grid">
+        <div class="reveal">
+          <h2>About</h2>
+          <div class="prose">
+            <p>I enjoy turning a vague requirement into a clear model first, then into code. My coursework and projects centre on object-oriented design, data structures and algorithms, and relational databases.</p>
+            <p>My strongest work so far uses Java design patterns and Oracle databases with PL/SQL. I'm now extending that into web development through my Web Engineering course.</p>
+          </div>
+        </div>
+        <dl class="stats reveal">
+          <div><dt>CGPA</dt><dd>3.73<small>/4.00</small></dd></div>
+          <div><dt>Projects</dt><dd>4</dd></div>
+          <div><dt>PL/SQL triggers written</dt><dd>21</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section alt" id="skills">
+      <div class="container">
+        <div class="section-intro reveal">
+          <h2>Skills</h2>
+          <p>What I use most, grouped by how I use it.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="card reveal">
+            <h3>Languages</h3>
+            <ul class="chips"><li>Java</li><li>C++</li><li>Python</li><li>SQL</li><li>PL/SQL</li></ul>
+          </article>
+          <article class="card reveal">
+            <h3>Computer science</h3>
+            <ul class="chips"><li>Object-oriented design</li><li>Data structures and algorithms</li><li>Design patterns</li><li>3NF normalization</li></ul>
+          </article>
+          <article class="card reveal">
+            <h3>Databases and tools</h3>
+            <ul class="chips"><li>Oracle Database</li><li>Triggers and procedures</li><li>JavaFX</li><li>Git and GitHub</li><li>VS Code</li></ul>
+          </article>
+          <article class="card reveal">
+            <h3>Currently learning</h3>
+            <ul class="chips chips-outline"><li>HTML and CSS</li><li>JavaScript</li><li>MERN stack</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="section-head reveal">
+        <div class="section-intro">
+          <h2>Projects</h2>
+          <p>Selected coursework and internship work.</p>
+        </div>
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button class="filter is-active" data-filter="all">All</button>
+          <button class="filter" data-filter="java">Java</button>
+          <button class="filter" data-filter="database">Database</button>
+          <button class="filter" data-filter="cpp">C++</button>
+          <button class="filter" data-filter="internship">Internship</button>
+        </div>
+      </div>
+
+      <div class="project-grid" id="project-grid">
+
+        <article class="project reveal" data-tags="java">
+          <div class="media">
+            <img src="nexus.png" alt="Screenshot of NEXUS, the procedural narrative engine" data-label="NEXUS screenshot" loading="lazy">
+          </div>
+          <div class="project-body">
+            <h3>NEXUS</h3>
+            <p>A procedural narrative engine in Java and JavaFX. It generates stories across Fantasy, Horror and Sci-Fi worlds, with audio and imagery that change per world.</p>
+            <ul class="chips chips-small"><li>Java</li><li>JavaFX</li><li>Abstract Factory</li><li>Observer</li><li>Strategy</li><li>Decorator</li></ul>
+          </div>
+        </article>
+
+        <article class="project reveal" data-tags="database">
+          <div class="media">
+            <img src="smartforensic.png" alt="Screenshot of the Smart Forensic and Evidence Management System" data-label="Smart Forensic screenshot" loading="lazy">
+          </div>
+          <div class="project-body">
+            <h3>Smart Forensic and Evidence Management System</h3>
+            <p>A group project with Ayela Hamid. A desktop app on an Oracle database with 18 tables and 21 PL/SQL triggers, role-based access and SHA-256 hashing for evidence integrity. The schema is in 3NF.</p>
+            <ul class="chips chips-small"><li>Python</li><li>Tkinter</li><li>Oracle DB</li><li>PL/SQL</li></ul>
+            <div class="links"><a href="https://github.com/Alveena-Zafar/SMART_FORENSIC_AND_EVIDENCE_MANAGEMENT_SYSTEM" target="_blank" rel="noopener">View on GitHub</a></div>
+          </div>
+        </article>
+
+        <article class="project reveal" data-tags="internship">
+          <div class="media">
+            <img src="promptcraft.png" alt="Screenshot of PromptCraft AI, Task 01" data-label="PromptCraft AI screenshot" loading="lazy">
+          </div>
+          <div class="project-body">
+            <h3>PromptCraft AI, Task 01</h3>
+            <p>Task 01 of the PromptCraft AI series, completed during my DecodeLabs Full Stack Virtual Internship (Batch 2026).</p>
+            <ul class="chips chips-small"><li>DecodeLabs</li><li>Virtual internship</li></ul>
+            <div class="links"><a href="https://github.com/Alveena-Zafar/PromptCraft-AI-Task-01-Alveena_Zafar_DecodeLabs" target="_blank" rel="noopener">View on GitHub</a></div>
+          </div>
+        </article>
+
+        <article class="project reveal" data-tags="cpp">
+          <div class="project-body">
+            <h3>Digital Detective System</h3>
+            <p>A C++ project built around data structures and algorithms for the DSA course.</p>
+            <ul class="chips chips-small"><li>C++</li><li>DSA</li></ul>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty" id="empty" hidden>No projects in this category yet.</p>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section alt" id="education">
+      <div class="container">
+        <div class="section-intro reveal">
+          <h2>Education</h2>
+        </div>
+        <article class="card edu reveal">
+          <h3>BS Software Engineering</h3>
+          <p class="meta">University of Engineering and Technology, Taxila</p>
+          <p>CGPA 3.73/4.00. Coursework includes OOP, data structures and algorithms, database systems, software construction and web engineering.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="contact-panel reveal"><div class="contact-grid">
+        <div>
+          <h2>Contact</h2>
+          <p class="prose">I'm applying for software internships and happy to talk about any of the projects above.</p>
+          <div class="email-row">
+            <a id="email-link" href="mailto:gondalalveena@gmail.com">gondalalveena@gmail.com</a>
+            <button id="copy-email" class="btn btn-secondary btn-small" type="button" data-email="gondalalveena@gmail.com">Copy email</button>
+          </div>
+          <p class="form-status" id="copy-status" role="status"></p>
+          <ul class="contact-links">
+            <li><a href="https://github.com/Alveena-Zafar" target="_blank" rel="noopener">github.com/Alveena-Zafar</a></li>
+            <li><a href="https://www.linkedin.com/in/alveena-zafar" target="_blank" rel="noopener">linkedin.com/in/alveena-zafar</a></li>
+          </ul>
+        </div>
+        <form id="contact-form" class="card" novalidate>
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+          <p class="error" data-for="name"></p>
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+          <p class="error" data-for="email"></p>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+          <p class="error" data-for="message"></p>
+
+          <button class="btn btn-primary" type="submit">Send message</button>
+          <p class="form-status" id="form-status" role="status"></p>
+        </form>
+      </div></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Alveena. Built with HTML, CSS and JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
