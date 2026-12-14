@@ -2,7 +2,7 @@
 
 Personal portfolio website of Alveena, a BS Software Engineering student at UET Taxila. Built with plain HTML, CSS and JavaScript for the Web Engineering Lab (Assignment 1).
 
-**Live site:** https://github.com/Alveena-Zafar/portfolio.git
+**Live site:** https://alveena-zafar.github.io/portfolio/
 
 ## Sections
 
